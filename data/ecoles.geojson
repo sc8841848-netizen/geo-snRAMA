@@ -1,0 +1,21 @@
+{
+"type": "FeatureCollection",
+"name": "ecoles",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32628" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": "3647023073", "code": 2082, "fclass": "school", "name": "ecole 1 walalde" }, "geometry": { "type": "Point", "coordinates": [ 585946.148606349946931, 1824873.969317033654079 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8221932448", "code": 2082, "fclass": "school", "name": "ecole2 walalde" }, "geometry": { "type": "Point", "coordinates": [ 585555.667064365348779, 1825069.99978570244275 ] } },
+{ "type": "Feature", "properties": { "osm_id": "4786438104", "code": 2082, "fclass": "school", "name": "Elementary School" }, "geometry": { "type": "Point", "coordinates": [ 624414.268639787798747, 1776843.228414315497503 ] } },
+{ "type": "Feature", "properties": { "osm_id": "6178329485", "code": 2082, "fclass": "school", "name": null }, "geometry": { "type": "Point", "coordinates": [ 612743.290988743305206, 1780529.642768480349332 ] } },
+{ "type": "Feature", "properties": { "osm_id": "12405533726", "code": 2082, "fclass": "school", "name": "Daara Thierno Lamine Sow Pété" }, "geometry": { "type": "Point", "coordinates": [ 612854.393108953372575, 1780620.24433770403266 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8639800650", "code": 2082, "fclass": "school", "name": "Ecole élémentaire" }, "geometry": { "type": "Point", "coordinates": [ 476310.850422472634818, 1827279.559998095501214 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8639800651", "code": 2082, "fclass": "school", "name": "Collége" }, "geometry": { "type": "Point", "coordinates": [ 476316.18780622916529, 1826709.990089087281376 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8639800652", "code": 2082, "fclass": "school", "name": "Lycée de Fanaye" }, "geometry": { "type": "Point", "coordinates": [ 475320.284143116616178, 1826729.086152855306864 ] } },
+{ "type": "Feature", "properties": { "osm_id": "12460548658", "code": 2082, "fclass": "school", "name": "Hamat ba" }, "geometry": { "type": "Point", "coordinates": [ 504703.459574028034694, 1841012.183789062779397 ] } },
+{ "type": "Feature", "properties": { "osm_id": "13134505601", "code": 2082, "fclass": "school", "name": "ecole elementaire dialmath 2" }, "geometry": { "type": "Point", "coordinates": [ 486051.548394689918496, 1825629.427948903525248 ] } },
+{ "type": "Feature", "properties": { "osm_id": "13134611402", "code": 2082, "fclass": "school", "name": "lycée et CEM de dimath" }, "geometry": { "type": "Point", "coordinates": [ 486808.475882845756132, 1825384.070948431501165 ] } },
+{ "type": "Feature", "properties": { "osm_id": "13134657402", "code": 2082, "fclass": "school", "name": "case des tous petits" }, "geometry": { "type": "Point", "coordinates": [ 487303.384981158480514, 1825533.342490301234648 ] } },
+{ "type": "Feature", "properties": { "osm_id": "13134664801", "code": 2082, "fclass": "school", "name": "ecole elementaire dialmath 2" }, "geometry": { "type": "Point", "coordinates": [ 487337.405079269956332, 1825513.952878094743937 ] } },
+{ "type": "Feature", "properties": { "osm_id": "13134744901", "code": 2082, "fclass": "school", "name": "école primaire publique de Dimath" }, "geometry": { "type": "Point", "coordinates": [ 488550.470986110449303, 1825434.124513155547902 ] } }
+]
+}
